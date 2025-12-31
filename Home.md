@@ -1,0 +1,1 @@
+We are building a local platform to connect students and graduates with opportunities. We are starting from the City of Port-Harcourt.
